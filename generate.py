@@ -21,13 +21,13 @@ WIDTH = 62  # characters per info line (monospace alignment)
 # A list value is rendered on several lines (long values must fit in WIDTH).
 PROFILE: dict[str, str | list[str]] = {
     "Building since": "Jul 2026",  # when real activity started, not account age
-    "Host": "Vravura",
-    "Kernel": "Relay Method (REF v1)",
-    "IDE": "VS Code + Claude Code",
+    "Host": "vravura",
+    "Kernel": "Interpretable Context Methodology (ICM)",
+    "Tools": "T3 Code, Codex, Claude Code",
     "Languages.Computer": "HTML, CSS, JSON, YAML",
     "Languages.Real": "Spanish, English, Chinese (basic)",
-    "Focus.Building": "AI-assisted workflows, web products",
-    "Focus.Domains": ["Innovation, strategy, financial services,", "age-tech and health-tech"],
+    "Focus.Building": "AI workspaces, agent workflows, integrations",
+    "Focus.Domains": "Innovation, strategy, product development",
     "Email": "milo@vravura.com",
 }
 
@@ -112,10 +112,10 @@ def build(theme: str, c: dict[str, str], stats: dict[str, str]) -> str:
         for i, part in enumerate([value] if isinstance(value, str) else value):
             lines.append(("kv", (key if i == 0 else "", part)))
 
-    for k in ("Building since", "Host", "Kernel", "IDE"):
+    for k in ("Building since", "Host", "Kernel", "Tools"):
         add_kv(k)
     lines.append(("gap", ""))
-    lines.append(("kv", ("Languages.Programming", stats["Languages"])))
+    lines.append(("kv", ("GitHub.Languages", stats["Languages"])))
     for k in ("Languages.Computer", "Languages.Real"):
         add_kv(k)
     lines.append(("gap", ""))
