@@ -22,7 +22,7 @@ WIDTH = 62  # characters per info line (monospace alignment)
 PROFILE: dict[str, str | list[str]] = {
     "Building since": "Jul 2026",  # when real activity started, not account age
     "Host": "vravura",
-    "Kernel": "Interpretable Context Methodology (ICM)",
+    "Kernel": "ICM",
     "Tools": "T3 Code, Codex, Claude Code",
     "Languages.Computer": "HTML, CSS, JSON, YAML",
     "Languages.Real": "Spanish, English, Chinese (basic)",
@@ -72,11 +72,14 @@ def fetch_stats() -> dict[str, str]:
         for e in repo["languages"]["edges"]:
             sizes[e["node"]["name"]] = sizes.get(e["node"]["name"], 0) + e["size"]
     total = sum(sizes.values()) or 1
-    top = sorted(sizes.items(), key=lambda kv: kv[1], reverse=True)[:3]
+    featured_languages = ("TypeScript", "JavaScript", "Python")
     return {
         "Contributions": f"{cal['totalContributions']} (12 mo)",
         "Recent": f"{sum(days[-90:])} (90 d)",
-        "Languages": ", ".join(f"{n} {round(s * 100 / total)}%" for n, s in top),
+        "Languages": ", ".join(
+            f"{name} {round(sizes.get(name, 0) * 100 / total)}%"
+            for name in featured_languages
+        ),
     }
 
 
