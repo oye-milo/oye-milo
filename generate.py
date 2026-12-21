@@ -20,7 +20,7 @@ WIDTH = 62  # characters per info line (monospace alignment)
 
 # A list value is rendered on several lines (long values must fit in WIDTH).
 PROFILE: dict[str, str | list[str]] = {
-    "Building since": "Jul 2026",  # when real activity started, not account age
+    "Building since": "2020",
     "Host": "vravura",
     "Kernel": "ICM",
     "Tools": "T3 Code, Codex, Claude Code",
