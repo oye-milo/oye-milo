@@ -15,7 +15,7 @@ import subprocess
 from html import escape
 from pathlib import Path
 
-USER = "Milo-ve"
+USER = "oye-milo"
 WIDTH = 62  # characters per info line (monospace alignment)
 
 # A list value is rendered on several lines (long values must fit in WIDTH).
