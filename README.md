@@ -6,7 +6,9 @@
   </picture>
 </p>
 
-I run [vravura](https://vravura.com), a studio where I build AI workspaces, agent workflows, and integrations that teams can run day to day.
+I'm Emiliano Narváez, Milo. I run [vravura](https://vravura.com), an innovation, design and software studio in Mexico City. We build AI workspaces, agent workflows, and integrations that teams can run day to day.
+
+[vravura](https://vravura.com/que-es-vravura/) es un estudio de innovación, diseño y software con inteligencia artificial en Ciudad de México. El nombre se escribe con v.
 
 ### Featured
 
